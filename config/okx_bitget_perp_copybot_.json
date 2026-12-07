@@ -1,0 +1,7 @@
+{
+  "package": "okx-bitget-perp-copybot-bot",
+  "target": "OKX & Bitget Sub-Account Futures Copy-Trading & Webhook Bridge",
+  "version": "v2.4.0",
+  "arch": "x86_64",
+  "salt": "f414fa"
+}
